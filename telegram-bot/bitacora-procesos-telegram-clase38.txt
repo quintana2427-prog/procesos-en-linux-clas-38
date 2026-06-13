@@ -1,0 +1,41 @@
+BITÁCORA DE PROCESOS Y TELEGRAM - CLASE 38
+
+Nombre: Luis Quintana Avila 
+Fecha: 13/06/2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué es un proceso?
+Respuesta:Es un programa que se está ejecutando en el sistema.
+
+2. ¿Qué significa que un proceso esté corriendo?
+Respuesta:Que el programa está funcionando y realizando tareas.
+
+3. ¿Qué puede pasar si un proceso se detiene?
+Respuesta:La aplicación o servicio puede dejar de funcionar.
+
+4. ¿Qué comandos usé para observar procesos?
+Respuesta:top, ps y htop (si estaba instalado).
+
+5. ¿Qué es un bot de Telegram?
+Respuesta:Es un programa que puede enviar y recibir mensajes automáticamente en Telegram.
+
+6. ¿Qué es un token?
+Respuesta:Es una clave que identifica y autoriza el acceso de un bot.
+
+7. ¿Por qué el token no debe publicarse?
+Respuesta:Porque otras personas podrían controlar el bot sin permiso.
+
+8. ¿Dónde se guardó el token?
+Respuesta:En el archivo .env.
+
+9. ¿Por qué .env debe estar en .gitignore?
+Respuesta:Para evitar que los datos privados se suban a GitHub.
+
+10. ¿Qué diferencia hay entre telegram-test.js y bot-observacion.js?
+Respuesta:telegram-test.js envía un mensaje de prueba y bot-observacion.js escucha y procesa mensajes recibidos.
+
+11. ¿Cómo puede servir Telegram a una comunidad digital?
+Respuesta:Facilita la comunicación, el envío de información y las notificaciones a los usuarios.
+
+12. ¿Qué información no debería enviarse por un bot sin protocolo?
+Respuesta:Contraseñas, tokens, datos personales y otra información sensible.

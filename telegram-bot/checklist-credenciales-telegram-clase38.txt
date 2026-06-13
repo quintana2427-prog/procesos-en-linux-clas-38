@@ -1,0 +1,19 @@
+CHECKLIST DE CREDENCIALES Y TELEGRAM - CLASE 38
+
+[X] Comprendí qué es un proceso.
+[X] Observé procesos con ps.
+[X] Observé procesos con ps aux.
+[X] Busqué procesos Node.js con grep.
+[X] Usé pgrep node.
+[X] Usé top.
+[X] Comprendí cómo detener un proceso con Ctrl + C.
+[X] Comprendí qué es un bot de Telegram.
+[X] Comprendí qué es un token.
+[X] No publiqué el token.
+[X] No tomé capturas con el token visible.
+[X] Guardé el token en .env.
+[X] Agregué .env al .gitignore.
+[X] Verifiqué que .env no se suba a GitHub.
+[X] No usé datos personales reales.
+[X] No envié información sensible por Telegram.
+[X] Documenté la práctica en la bitácora.
